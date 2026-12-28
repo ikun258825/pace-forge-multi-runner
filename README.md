@@ -9,6 +9,8 @@
 
 **一次启动，按顺序提交本人多个账号的运动数据。** 选好要启用的账号后，双击 `start.cmd`，启动器会逐个检查今天的记录、剩余额度和冷却时间。已经完成的自动跳过，有提醒的停下来等你决定，每条结果都能单独查看。
 
+**[下载 Windows x64 一键运行包 · v1.0.0](https://github.com/ikun258825/pace-forge-multi-runner/raw/refs/heads/windows-builds/pace-forge-multi-runner-v1.0.0-windows-x64.zip)**　[校验文件与构建说明](https://github.com/ikun258825/pace-forge-multi-runner/tree/windows-builds)
+
 [下载源码 ZIP](https://github.com/ikun258825/pace-forge-multi-runner/archive/refs/heads/main.zip) · [首次配置](#首次配置) · [提交前确认](#提交前确认) · [原作者仓库](https://github.com/IRmsk/pace-forge)
 
 ![Windows 一键运行窗口，显示三个启用账号、一个停用账号和可取消的倒计时](docs/launcher.png)
@@ -29,7 +31,10 @@
 
 ## 首次配置
 
-需要 **Windows x64、Node.js 22.12 或更高版本、.NET Framework 4.x 的 WPF 和 C# 编译器**。图形窗口从 Node.js 默认安装目录或本程序目录寻找 `node.exe`。不需要安装 npm 依赖。
+需要 **Windows x64、Node.js 22.12 或更高版本、.NET Framework 4.x 的 WPF**。图形窗口从 Node.js 默认安装目录或本程序目录寻找 `node.exe`。不需要安装 npm 依赖。
+
+- **Windows 下载包**内含由[对应源码](https://github.com/ikun258825/pace-forge-multi-runner/tree/a4ab49ea6b35f5a92cf867aa973aa5b8d636a7a3)编译的未签名 `PaceForgeRunner.exe`。解压后可以直接使用，下方第 4 步无须编译。
+- **源码 ZIP**不含可执行文件，首次构建还需要 .NET Framework 的 C# 编译器和允许本地构建的 PowerShell 环境。
 
 当前只适配本机 **`pace-forge-desktop.exe` v0.2.1**，要求控制台提供对应的本地 HTTP 接口。本仓库不附带原客户端、登录信息或可提交的路线。原项目的其他版本和普通 Web 控制台可能使用不同接口。
 

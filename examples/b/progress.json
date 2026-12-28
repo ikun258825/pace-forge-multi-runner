@@ -1,0 +1,15 @@
+{
+  "accountId": "202",
+  "cleanPlan": {
+    "exampleOnly": true,
+    "mode": "stadium_spatial",
+    "targetKm": 1.5,
+    "targetMin": 10,
+    "lane": 1,
+    "start": {
+      "lat": 0,
+      "lng": 0,
+      "coord": "gcj02"
+    }
+  }
+}

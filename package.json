@@ -1,0 +1,15 @@
+{
+  "name": "pace-forge-multi-runner",
+  "description": "依赖 IRmsk/pace-forge 的第三方 Windows 启动器，一键按顺序处理本人多个账号的提交。",
+  "repository": "github:ikun258825/pace-forge-multi-runner",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "test": "node --test --test-concurrency=1",
+    "check": "node index.mjs --check-config"
+  }
+}

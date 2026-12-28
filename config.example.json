@@ -1,0 +1,33 @@
+{
+  "baseUrl": "",
+  "timeoutMs": 60000,
+  "planAttempts": 20,
+  "bufferMs": 5000,
+  "strictNoWarnings": false,
+  "accounts": [
+    {
+      "name": "示例甲",
+      "id": "101",
+      "enabled": false,
+      "kind": "stadium",
+      "progressFile": "examples/a/progress.json",
+      "runsPerDay": 1,
+      "allowIgnoreCheatFlag": false,
+      "knownFlagged": false,
+      "fallbackCapM": 2000,
+      "capSource": "示例值，请替换为本人已核实的来源"
+    },
+    {
+      "name": "示例乙",
+      "id": "202",
+      "enabled": false,
+      "kind": "stadium",
+      "progressFile": "examples/b/progress.json",
+      "runsPerDay": 1,
+      "allowIgnoreCheatFlag": false,
+      "knownFlagged": false,
+      "fallbackCapM": 3000,
+      "capSource": "示例值，请替换为本人已核实的来源"
+    }
+  ]
+}
